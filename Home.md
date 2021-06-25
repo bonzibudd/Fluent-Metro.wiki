@@ -11,7 +11,3 @@
 
 ###### Classic styles:
  - 3.1 Use custom items as tiles
-%7F
-%7F
-%7F%7F
-### Change menu size
