@@ -1,1 +1,1 @@
-[Back to main page](https://github.com/bonzibudd/Fluent-Metro)
+[Back to main page](#fluent-metro)
