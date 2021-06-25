@@ -18,4 +18,4 @@ Fluent-Metro provides several ways to resize the menu how you like it. You can c
 
 To decrease the padding between main menu items, enable `Thinner padding between items` as shown below. This will make the spacing more similar to classic menus in Windows.
 
-<img src="https://user-images.githubusercontent.com/61938331/123442077-8522ca00-d5a2-11eb-98c6-8a604a53fd34.png" alt="Thinner padding" width=967 />
+<img src="https://user-images.githubusercontent.com/61938331/123442077-8522ca00-d5a2-11eb-98c6-8a604a53fd34.png" alt="Thinner padding" width=774 />
