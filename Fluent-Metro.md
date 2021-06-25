@@ -1,5 +1,3 @@
-## Fluent-Metro
-
 #### Contents:
 
 ###### General:
