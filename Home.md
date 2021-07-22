@@ -24,7 +24,7 @@ To decrease the padding between main menu items, enable `Thinner padding between
 
 If the menu still looks too big for your preference, you can enable the `Smaller right-hand text` option under `Main menu size`. This may reduce the overall size of the menu if you have many items in the right-hand list.
 
-<img src="https://user-images.githubusercontent.com/61938331/123471500-df805280-d5c3-11eb-8867-5f42fe489cc4.png" alt="Smaller right-hand" width=776 />
+<img src="https://user-images.githubusercontent.com/61938331/126655184-30709072-805c-4c32-bd8f-85332776159f.png" alt="Smaller right-hand" width=776 />
 
 Additionally, the `Compact (small icons)` option will decrease the size of the left-hand icons further, which may be helpful if you have a large amount of programs in your recent or pinned items lists.
 
